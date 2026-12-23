@@ -7,7 +7,7 @@ Want to map a domain's attack surface? Try [Spiderfootplus](https://spiderfootpl
 
 ## Authors
 
-- [@osintambition](https://github.com/osintambition)
+- [OSINTTools](https://osinttools.io) by [OSINTverse](https://osintverse.com)
 
 - [@dheerajydv19](https://github.com/dheerajydv19)
 
@@ -108,15 +108,15 @@ Contributions are always welcome!
 
 You can contact us any time on any of our social media platforms for any kind of suggestions and Contributions.
 
-Official Mail - osintambition@gmail.com
+Official Mail - hi@osinttools.io
 
 Blog - [https://osintblogs.com](https://osintblogs.com) — free OSINT guides and investigation tutorials
 
-GitHub - [https://github.com/osintambition](https://github.com/osintambition)
+GitHub - [https://github.com/osinttoolsio](https://github.com/osinttoolsio)
 
-Twitter - [https://twitter.com/osintambition](https://twitter.com/osintambition)
+X - [https://x.com/osintversehq](https://x.com/osintversehq)
 
-Telegram - [https://t.me/osintambition](https://t.me/osintambition)
+Reddit - [https://www.reddit.com/r/OSINTVerse/](https://www.reddit.com/r/OSINTVerse/)
 
 
 Developed with ❤️ in India 🇮🇳 
